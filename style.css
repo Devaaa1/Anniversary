@@ -1,0 +1,74 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #fff5f7;
+    color: #333;
+}
+
+/* NAVIGATION */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #ffffffcc;
+    padding: 10px;
+    text-align: center;
+    backdrop-filter: blur(8px);
+    z-index: 1000;
+}
+
+nav a {
+    margin: 0 6px;
+    text-decoration: none;
+    color: #e75480;
+    font-weight: 600;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    
+}
+
+/* PAGE */
+.page {
+    min-height: 100vh;
+    padding: 120px 20px 40px;
+    text-align: center;
+}
+
+.page h1, .page h2 {
+    color: #e75480;
+    margin-bottom: 15px;
+}
+
+.page p {
+    max-width: 600px;
+    margin: 0 auto 30px;
+    line-height: 1.6;
+}
+
+/* GALLERY */
+.gallery {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.gallery img {
+    width: 200px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* ANNIVERSARY PAGE */
+.special {
+    background: linear-gradient(to bottom right, #ffd1dc, #fff);
+}
